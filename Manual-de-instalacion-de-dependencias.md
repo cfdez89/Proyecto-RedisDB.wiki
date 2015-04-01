@@ -4,9 +4,11 @@ Se deben instalar dentro del directorio del proyecto
 Todo esta probado!!!
 
 -Npm package
+
 sudo apt-get install npm
 
 -NodeJS
+
 sudo add-apt-repository ppa:chris-lea/node.js
 sudo apt-get update 
 sudo apt-get install nodejs 
