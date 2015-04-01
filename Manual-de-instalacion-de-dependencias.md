@@ -10,16 +10,21 @@ sudo apt-get install npm
 -NodeJS
 
 sudo add-apt-repository ppa:chris-lea/node.js
+
 sudo apt-get update 
+
 sudo apt-get install nodejs 
 
 -Express
+
 npm install express --save
 
 -Parser de Json
+
 npm install body-parser
 
 -Redis(cliente para nodejs)
+
 npm install redis
 
 Instalacion de base de datos redis en el sistema
