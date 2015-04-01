@@ -44,3 +44,7 @@ Verificar la instalacion
 
 make test
 
+-Sails(Framework para construir aplicaciones nodejs compatible con redis)
+
+sudo npm -g install sails
+
