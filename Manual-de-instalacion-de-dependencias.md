@@ -1,7 +1,6 @@
 Dependencias necesarias para la aplicacion
 
-Se deben instalar dentro del directorio del proyecto
-Todo esta probado!!!
+Se deben instalar dentro del directorio del proyecto, todo esta probado!!!
 
 -Npm package
 
@@ -30,12 +29,18 @@ npm install redis
 Instalacion de base de datos redis en el sistema
 
 -Redis Database
+
 wget http://download.redis.io/redis-stable.tar.gz
+
 tar xvzf redis-stable.tar.gz
+
 cd redis-stable 
+
 make
+
 make install
 
 Verificar la instalacion
+
 make test
 
