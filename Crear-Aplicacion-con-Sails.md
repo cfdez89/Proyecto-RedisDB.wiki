@@ -1,1 +1,1 @@
-sails new nombre_proyecto
+>sails new nombre_proyecto
