@@ -44,7 +44,12 @@ Verificar la instalacion
 
 make test
 
--Sails(Framework para construir aplicaciones nodejs compatible con redis)
+-Socket.IO(Framework para usar sockets)
 
-sudo npm -g install sails
+sudo npm install socket.io
+
+- Nohm(modelo para darle estructura a lo q vamos a guardar en la bd)
+sudo npm install nohm
+
+
 
