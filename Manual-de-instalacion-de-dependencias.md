@@ -18,7 +18,7 @@ sudo apt-get install nodejs
 
 npm install express --save
 
--Parser de Json
+- Parser de Json
 
 npm install body-parser
 
@@ -51,6 +51,10 @@ sudo npm install socket.io
 - Nohm(modelo para darle estructura a lo q vamos a guardar en la bd)
 
 sudo npm install nohm
+
+-AngularJS(framework del lado del cliente)
+
+sudo npm install angularjs(yo no lo instale pues no lo reconocia la app, entonces lo mando a llamar desde el html, x lo q hace necesario tener internet)
 
 
 
