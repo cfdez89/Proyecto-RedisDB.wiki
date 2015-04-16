@@ -52,9 +52,10 @@ sudo npm install socket.io
 
 sudo npm install nohm
 
--AngularJS(framework del lado del cliente)
+- AngularJS(framework del lado del cliente)
 
 sudo npm install angularjs(yo no lo instale pues no lo reconocia la app, entonces lo mando a llamar desde el html, x lo q hace necesario tener internet)
+
 
 
 
