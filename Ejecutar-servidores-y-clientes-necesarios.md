@@ -1,3 +1,5 @@
+Para correr la aplicacion es necesario correr el servidor de redis, el servidor de la app e ir al browser al localhost
+
 Ir al proyecto
 
 >cd ruta_proyecto
@@ -7,6 +9,8 @@ Para correr el servidor de express
 >node servidor
 
 Para correr el cliente de express
+
+abren el browser de Chrome(pues nodejs corre en v8 que es la maquina virtual de Chrome)
 
 >localhost:3000
 
