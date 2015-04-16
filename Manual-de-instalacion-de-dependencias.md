@@ -14,7 +14,7 @@ sudo apt-get update
 
 sudo apt-get install nodejs 
 
--Express
+-Express(framework para nodejs en la parte de servidor)
 
 npm install express --save
 
@@ -49,6 +49,7 @@ make test
 sudo npm install socket.io
 
 - Nohm(modelo para darle estructura a lo q vamos a guardar en la bd)
+
 sudo npm install nohm
 
 
