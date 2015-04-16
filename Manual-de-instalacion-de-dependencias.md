@@ -48,7 +48,7 @@ make test
 
 sudo npm install socket.io
 
-- Nohm(modelo para darle estructura a lo q vamos a guardar en la bd)
+-Nohm(modelo para darle estructura a lo q vamos a guardar en la bd)
 
 sudo npm install nohm
 
