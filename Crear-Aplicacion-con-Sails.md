@@ -1,1 +1,0 @@
->sails new nombre_proyecto
