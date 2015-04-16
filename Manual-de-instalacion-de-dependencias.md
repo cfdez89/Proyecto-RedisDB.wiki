@@ -2,11 +2,11 @@ Dependencias necesarias para la aplicacion
 
 Se deben instalar dentro del directorio del proyecto, todo esta probado!!!
 
--Npm package
+- Npm package
 
 sudo apt-get install npm
 
--NodeJS
+- NodeJS
 
 sudo add-apt-repository ppa:chris-lea/node.js
 
@@ -14,7 +14,7 @@ sudo apt-get update
 
 sudo apt-get install nodejs 
 
--Express(framework para nodejs en la parte de servidor)
+- Express(framework para nodejs en la parte de servidor)
 
 npm install express --save
 
@@ -22,13 +22,13 @@ npm install express --save
 
 npm install body-parser
 
--Redis(cliente para nodejs)
+- Redis(cliente para nodejs)
 
 npm install redis
 
 Instalacion de base de datos redis en el sistema
 
--Redis Database
+- Redis Database
 
 wget http://download.redis.io/redis-stable.tar.gz
 
@@ -44,11 +44,11 @@ Verificar la instalacion
 
 make test
 
--Socket.IO(Framework para usar sockets)
+- Socket.IO(Framework para usar sockets)
 
 sudo npm install socket.io
 
--Nohm(modelo para darle estructura a lo q vamos a guardar en la bd)
+- Nohm(modelo para darle estructura a lo q vamos a guardar en la bd)
 
 sudo npm install nohm
 
