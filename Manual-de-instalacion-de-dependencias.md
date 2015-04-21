@@ -25,6 +25,7 @@ npm install body-parser
 - Redis(cliente para nodejs)
 
 npm install redis
+(en algunos casos sudo npm install hiredis)
 
 Instalacion de base de datos redis en el sistema
 
